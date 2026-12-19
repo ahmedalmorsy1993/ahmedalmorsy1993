@@ -53,7 +53,7 @@ I build web platforms: multi-tenant SaaS, fintech dashboards, and large e-commer
 
 ## Selected work
 
-**[Laravel Explain](https://github.com/ahmedalmorsy1993/laravel-explain)** · VS Code extension · MIT
+**[Laravel Explain](https://github.com/ahmedalmorsy1993/laravel-explain)** · VS Code extension · MIT · [Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ahmedismail.laravel-explain)
 
 Explains Laravel on hover: what the method does, an example, and a link to the docs page for the Laravel version your `composer.lock` actually pins. 450+ entries across Eloquent, query builder, collections, migrations, routes, validation rules and Blade directives, plus a fuzzy search command for the whole reference. Entries are plain JavaScript objects, so contributing one takes a minute and no build step.
 
